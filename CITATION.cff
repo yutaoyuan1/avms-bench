@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it as below."
+title: "AVMS-Bench: Autonomous EV Fleets as Mobile Storage under Lossy Telemetry"
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-17"
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/yutaoyuan1/avms-bench"
+abstract: "Outage scenarios, logged trajectories with hidden-state labels, baseline checkpoints and reference results for dispatching autonomous EV fleets as mobile storage under lossy telemetry, on two coupled power and road systems (IEEE 33-bus with Sioux Falls, IEEE 69-bus with Eastern Massachusetts)."
+keywords:
+  - mobile energy storage
+  - autonomous vehicles
+  - distribution network resilience
+  - partial observability
+  - benchmark
+authors:
+  - family-names: "Yu"
+    given-names: "Taoyuan"
+    affiliation: "Institute of Science Tokyo"
+    email: "yu.t.1805@m.isct.ac.jp"
+  - family-names: "Wang"
+    given-names: "Kui"
+    affiliation: "Institute of Science Tokyo"
+  - family-names: "Zhong"
+    given-names: "Jian"
+    affiliation: "Nanyang Technological University"
+  - family-names: "Li"
+    given-names: "Zongdian"
+    affiliation: "Zhejiang University"
+  - family-names: "Yu"
+    given-names: "Tao"
+    affiliation: "Institute of Science Tokyo"

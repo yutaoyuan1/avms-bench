@@ -1,0 +1,35 @@
+{
+ "_note": "System 1, test split, scenarios 0-4, 12 AVs, setting default. 'cpu' = generated on CPU by scripts/smoke_test.py --write-reference (used by CI). 'published_gpu' = first entries of results/reference/ieee33_siouxfalls/<method>_test_s0.npz (greedy run on GPU).",
+ "cpu": {
+  "greedy": [
+   399.37890625,
+   1053.716796875,
+   297.6392822265625,
+   597.6276245117188,
+   194.7257080078125
+  ],
+  "milp_stale": [
+   340.1101379394531,
+   439.602294921875,
+   158.04457092285156,
+   607.6276245117188,
+   134.7257080078125
+  ]
+ },
+ "published_gpu": {
+  "greedy": [
+   392.7122802734375,
+   1053.717041015625,
+   328.493408203125,
+   597.6276245117188,
+   194.7257080078125
+  ],
+  "milp_stale": [
+   340.1101379394531,
+   439.602294921875,
+   158.04457092285156,
+   607.6276245117188,
+   134.7257080078125
+  ]
+ }
+}

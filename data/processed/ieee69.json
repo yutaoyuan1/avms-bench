@@ -1,0 +1,1118 @@
+{
+ "name": "IEEE 69-bus (Baran & Wu 1989)",
+ "source": "https://github.com/MATPOWER/matpower/blob/master/data/case69.m",
+ "citation": "M. E. Baran and F. F. Wu, IEEE Trans. Power Delivery 4(1):725-734, 1989",
+ "base_kv": 12.66,
+ "base_mva": 10.0,
+ "slack_bus": 0,
+ "index_base": 0,
+ "buses": [
+  {
+   "id": 0,
+   "name": 1,
+   "type": 3,
+   "p_kw": 0.0,
+   "q_kvar": 0.0,
+   "vmax": 1.0,
+   "vmin": 1.0
+  },
+  {
+   "id": 1,
+   "name": 2,
+   "type": 1,
+   "p_kw": 0.0,
+   "q_kvar": 0.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 2,
+   "name": 3,
+   "type": 1,
+   "p_kw": 0.0,
+   "q_kvar": 0.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 3,
+   "name": 4,
+   "type": 1,
+   "p_kw": 0.0,
+   "q_kvar": 0.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 4,
+   "name": 5,
+   "type": 1,
+   "p_kw": 0.0,
+   "q_kvar": 0.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 5,
+   "name": 6,
+   "type": 1,
+   "p_kw": 2.6,
+   "q_kvar": 2.2,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 6,
+   "name": 7,
+   "type": 1,
+   "p_kw": 40.4,
+   "q_kvar": 30.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 7,
+   "name": 8,
+   "type": 1,
+   "p_kw": 75.0,
+   "q_kvar": 54.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 8,
+   "name": 9,
+   "type": 1,
+   "p_kw": 30.0,
+   "q_kvar": 22.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 9,
+   "name": 10,
+   "type": 1,
+   "p_kw": 28.0,
+   "q_kvar": 19.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 10,
+   "name": 11,
+   "type": 1,
+   "p_kw": 145.0,
+   "q_kvar": 104.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 11,
+   "name": 12,
+   "type": 1,
+   "p_kw": 145.0,
+   "q_kvar": 104.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 12,
+   "name": 13,
+   "type": 1,
+   "p_kw": 8.0,
+   "q_kvar": 5.5,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 13,
+   "name": 14,
+   "type": 1,
+   "p_kw": 8.0,
+   "q_kvar": 5.5,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 14,
+   "name": 15,
+   "type": 1,
+   "p_kw": 0.0,
+   "q_kvar": 0.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 15,
+   "name": 16,
+   "type": 1,
+   "p_kw": 45.5,
+   "q_kvar": 30.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 16,
+   "name": 17,
+   "type": 1,
+   "p_kw": 60.0,
+   "q_kvar": 35.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 17,
+   "name": 18,
+   "type": 1,
+   "p_kw": 60.0,
+   "q_kvar": 35.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 18,
+   "name": 19,
+   "type": 1,
+   "p_kw": 0.0,
+   "q_kvar": 0.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 19,
+   "name": 20,
+   "type": 1,
+   "p_kw": 1.0,
+   "q_kvar": 0.6,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 20,
+   "name": 21,
+   "type": 1,
+   "p_kw": 114.0,
+   "q_kvar": 81.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 21,
+   "name": 22,
+   "type": 1,
+   "p_kw": 5.3,
+   "q_kvar": 3.5,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 22,
+   "name": 23,
+   "type": 1,
+   "p_kw": 0.0,
+   "q_kvar": 0.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 23,
+   "name": 24,
+   "type": 1,
+   "p_kw": 28.0,
+   "q_kvar": 20.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 24,
+   "name": 25,
+   "type": 1,
+   "p_kw": 0.0,
+   "q_kvar": 0.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 25,
+   "name": 26,
+   "type": 1,
+   "p_kw": 14.0,
+   "q_kvar": 10.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 26,
+   "name": 27,
+   "type": 1,
+   "p_kw": 14.0,
+   "q_kvar": 10.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 27,
+   "name": 28,
+   "type": 1,
+   "p_kw": 26.0,
+   "q_kvar": 18.6,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 28,
+   "name": 29,
+   "type": 1,
+   "p_kw": 26.0,
+   "q_kvar": 18.6,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 29,
+   "name": 30,
+   "type": 1,
+   "p_kw": 0.0,
+   "q_kvar": 0.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 30,
+   "name": 31,
+   "type": 1,
+   "p_kw": 0.0,
+   "q_kvar": 0.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 31,
+   "name": 32,
+   "type": 1,
+   "p_kw": 0.0,
+   "q_kvar": 0.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 32,
+   "name": 33,
+   "type": 1,
+   "p_kw": 14.0,
+   "q_kvar": 10.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 33,
+   "name": 34,
+   "type": 1,
+   "p_kw": 19.5,
+   "q_kvar": 14.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 34,
+   "name": 35,
+   "type": 1,
+   "p_kw": 6.0,
+   "q_kvar": 4.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 35,
+   "name": 36,
+   "type": 1,
+   "p_kw": 26.0,
+   "q_kvar": 18.6,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 36,
+   "name": 37,
+   "type": 1,
+   "p_kw": 26.0,
+   "q_kvar": 18.6,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 37,
+   "name": 38,
+   "type": 1,
+   "p_kw": 0.0,
+   "q_kvar": 0.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 38,
+   "name": 39,
+   "type": 1,
+   "p_kw": 24.0,
+   "q_kvar": 17.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 39,
+   "name": 40,
+   "type": 1,
+   "p_kw": 24.0,
+   "q_kvar": 17.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 40,
+   "name": 41,
+   "type": 1,
+   "p_kw": 1.2,
+   "q_kvar": 1.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 41,
+   "name": 42,
+   "type": 1,
+   "p_kw": 0.0,
+   "q_kvar": 0.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 42,
+   "name": 43,
+   "type": 1,
+   "p_kw": 6.0,
+   "q_kvar": 4.3,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 43,
+   "name": 44,
+   "type": 1,
+   "p_kw": 0.0,
+   "q_kvar": 0.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 44,
+   "name": 45,
+   "type": 1,
+   "p_kw": 39.2,
+   "q_kvar": 26.3,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 45,
+   "name": 46,
+   "type": 1,
+   "p_kw": 39.2,
+   "q_kvar": 26.3,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 46,
+   "name": 47,
+   "type": 1,
+   "p_kw": 0.0,
+   "q_kvar": 0.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 47,
+   "name": 48,
+   "type": 1,
+   "p_kw": 79.0,
+   "q_kvar": 56.4,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 48,
+   "name": 49,
+   "type": 1,
+   "p_kw": 384.7,
+   "q_kvar": 274.5,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 49,
+   "name": 50,
+   "type": 1,
+   "p_kw": 384.7,
+   "q_kvar": 274.5,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 50,
+   "name": 51,
+   "type": 1,
+   "p_kw": 40.5,
+   "q_kvar": 28.3,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 51,
+   "name": 52,
+   "type": 1,
+   "p_kw": 3.6,
+   "q_kvar": 2.7,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 52,
+   "name": 53,
+   "type": 1,
+   "p_kw": 4.3,
+   "q_kvar": 3.5,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 53,
+   "name": 54,
+   "type": 1,
+   "p_kw": 26.4,
+   "q_kvar": 19.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 54,
+   "name": 55,
+   "type": 1,
+   "p_kw": 24.0,
+   "q_kvar": 17.2,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 55,
+   "name": 56,
+   "type": 1,
+   "p_kw": 0.0,
+   "q_kvar": 0.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 56,
+   "name": 57,
+   "type": 1,
+   "p_kw": 0.0,
+   "q_kvar": 0.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 57,
+   "name": 58,
+   "type": 1,
+   "p_kw": 0.0,
+   "q_kvar": 0.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 58,
+   "name": 59,
+   "type": 1,
+   "p_kw": 100.0,
+   "q_kvar": 72.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 59,
+   "name": 60,
+   "type": 1,
+   "p_kw": 0.0,
+   "q_kvar": 0.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 60,
+   "name": 61,
+   "type": 1,
+   "p_kw": 1244.0,
+   "q_kvar": 888.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 61,
+   "name": 62,
+   "type": 1,
+   "p_kw": 32.0,
+   "q_kvar": 23.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 62,
+   "name": 63,
+   "type": 1,
+   "p_kw": 0.0,
+   "q_kvar": 0.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 63,
+   "name": 64,
+   "type": 1,
+   "p_kw": 227.0,
+   "q_kvar": 162.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 64,
+   "name": 65,
+   "type": 1,
+   "p_kw": 59.0,
+   "q_kvar": 42.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 65,
+   "name": 66,
+   "type": 1,
+   "p_kw": 18.0,
+   "q_kvar": 13.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 66,
+   "name": 67,
+   "type": 1,
+   "p_kw": 18.0,
+   "q_kvar": 13.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 67,
+   "name": 68,
+   "type": 1,
+   "p_kw": 28.0,
+   "q_kvar": 20.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  },
+  {
+   "id": 68,
+   "name": 69,
+   "type": 1,
+   "p_kw": 28.0,
+   "q_kvar": 20.0,
+   "vmax": 1.1,
+   "vmin": 0.9
+  }
+ ],
+ "lines": [
+  {
+   "from_bus": 0,
+   "to_bus": 1,
+   "r_ohm": 0.0005,
+   "x_ohm": 0.0012,
+   "status": 1
+  },
+  {
+   "from_bus": 1,
+   "to_bus": 2,
+   "r_ohm": 0.0005,
+   "x_ohm": 0.0012,
+   "status": 1
+  },
+  {
+   "from_bus": 2,
+   "to_bus": 3,
+   "r_ohm": 0.0015,
+   "x_ohm": 0.0036,
+   "status": 1
+  },
+  {
+   "from_bus": 3,
+   "to_bus": 4,
+   "r_ohm": 0.0251,
+   "x_ohm": 0.0294,
+   "status": 1
+  },
+  {
+   "from_bus": 4,
+   "to_bus": 5,
+   "r_ohm": 0.366,
+   "x_ohm": 0.1864,
+   "status": 1
+  },
+  {
+   "from_bus": 5,
+   "to_bus": 6,
+   "r_ohm": 0.381,
+   "x_ohm": 0.1941,
+   "status": 1
+  },
+  {
+   "from_bus": 6,
+   "to_bus": 7,
+   "r_ohm": 0.0922,
+   "x_ohm": 0.047,
+   "status": 1
+  },
+  {
+   "from_bus": 7,
+   "to_bus": 8,
+   "r_ohm": 0.0493,
+   "x_ohm": 0.0251,
+   "status": 1
+  },
+  {
+   "from_bus": 8,
+   "to_bus": 9,
+   "r_ohm": 0.819,
+   "x_ohm": 0.2707,
+   "status": 1
+  },
+  {
+   "from_bus": 9,
+   "to_bus": 10,
+   "r_ohm": 0.1872,
+   "x_ohm": 0.0619,
+   "status": 1
+  },
+  {
+   "from_bus": 10,
+   "to_bus": 11,
+   "r_ohm": 0.7114,
+   "x_ohm": 0.2351,
+   "status": 1
+  },
+  {
+   "from_bus": 11,
+   "to_bus": 12,
+   "r_ohm": 1.03,
+   "x_ohm": 0.34,
+   "status": 1
+  },
+  {
+   "from_bus": 12,
+   "to_bus": 13,
+   "r_ohm": 1.044,
+   "x_ohm": 0.34,
+   "status": 1
+  },
+  {
+   "from_bus": 13,
+   "to_bus": 14,
+   "r_ohm": 1.058,
+   "x_ohm": 0.3496,
+   "status": 1
+  },
+  {
+   "from_bus": 14,
+   "to_bus": 15,
+   "r_ohm": 0.1966,
+   "x_ohm": 0.065,
+   "status": 1
+  },
+  {
+   "from_bus": 15,
+   "to_bus": 16,
+   "r_ohm": 0.3744,
+   "x_ohm": 0.1238,
+   "status": 1
+  },
+  {
+   "from_bus": 16,
+   "to_bus": 17,
+   "r_ohm": 0.0047,
+   "x_ohm": 0.0016,
+   "status": 1
+  },
+  {
+   "from_bus": 17,
+   "to_bus": 18,
+   "r_ohm": 0.3276,
+   "x_ohm": 0.1083,
+   "status": 1
+  },
+  {
+   "from_bus": 18,
+   "to_bus": 19,
+   "r_ohm": 0.2106,
+   "x_ohm": 0.069,
+   "status": 1
+  },
+  {
+   "from_bus": 19,
+   "to_bus": 20,
+   "r_ohm": 0.3416,
+   "x_ohm": 0.1129,
+   "status": 1
+  },
+  {
+   "from_bus": 20,
+   "to_bus": 21,
+   "r_ohm": 0.014,
+   "x_ohm": 0.0046,
+   "status": 1
+  },
+  {
+   "from_bus": 21,
+   "to_bus": 22,
+   "r_ohm": 0.1591,
+   "x_ohm": 0.0526,
+   "status": 1
+  },
+  {
+   "from_bus": 22,
+   "to_bus": 23,
+   "r_ohm": 0.3463,
+   "x_ohm": 0.1145,
+   "status": 1
+  },
+  {
+   "from_bus": 23,
+   "to_bus": 24,
+   "r_ohm": 0.7488,
+   "x_ohm": 0.2475,
+   "status": 1
+  },
+  {
+   "from_bus": 24,
+   "to_bus": 25,
+   "r_ohm": 0.3089,
+   "x_ohm": 0.1021,
+   "status": 1
+  },
+  {
+   "from_bus": 25,
+   "to_bus": 26,
+   "r_ohm": 0.1732,
+   "x_ohm": 0.0572,
+   "status": 1
+  },
+  {
+   "from_bus": 2,
+   "to_bus": 27,
+   "r_ohm": 0.0044,
+   "x_ohm": 0.0108,
+   "status": 1
+  },
+  {
+   "from_bus": 27,
+   "to_bus": 28,
+   "r_ohm": 0.064,
+   "x_ohm": 0.1565,
+   "status": 1
+  },
+  {
+   "from_bus": 28,
+   "to_bus": 29,
+   "r_ohm": 0.3978,
+   "x_ohm": 0.1315,
+   "status": 1
+  },
+  {
+   "from_bus": 29,
+   "to_bus": 30,
+   "r_ohm": 0.0702,
+   "x_ohm": 0.0232,
+   "status": 1
+  },
+  {
+   "from_bus": 30,
+   "to_bus": 31,
+   "r_ohm": 0.351,
+   "x_ohm": 0.116,
+   "status": 1
+  },
+  {
+   "from_bus": 31,
+   "to_bus": 32,
+   "r_ohm": 0.839,
+   "x_ohm": 0.2816,
+   "status": 1
+  },
+  {
+   "from_bus": 32,
+   "to_bus": 33,
+   "r_ohm": 1.708,
+   "x_ohm": 0.5646,
+   "status": 1
+  },
+  {
+   "from_bus": 33,
+   "to_bus": 34,
+   "r_ohm": 1.474,
+   "x_ohm": 0.4873,
+   "status": 1
+  },
+  {
+   "from_bus": 2,
+   "to_bus": 35,
+   "r_ohm": 0.0044,
+   "x_ohm": 0.0108,
+   "status": 1
+  },
+  {
+   "from_bus": 35,
+   "to_bus": 36,
+   "r_ohm": 0.064,
+   "x_ohm": 0.1565,
+   "status": 1
+  },
+  {
+   "from_bus": 36,
+   "to_bus": 37,
+   "r_ohm": 0.1053,
+   "x_ohm": 0.123,
+   "status": 1
+  },
+  {
+   "from_bus": 37,
+   "to_bus": 38,
+   "r_ohm": 0.0304,
+   "x_ohm": 0.0355,
+   "status": 1
+  },
+  {
+   "from_bus": 38,
+   "to_bus": 39,
+   "r_ohm": 0.0018,
+   "x_ohm": 0.0021,
+   "status": 1
+  },
+  {
+   "from_bus": 39,
+   "to_bus": 40,
+   "r_ohm": 0.7283,
+   "x_ohm": 0.8509,
+   "status": 1
+  },
+  {
+   "from_bus": 40,
+   "to_bus": 41,
+   "r_ohm": 0.31,
+   "x_ohm": 0.3623,
+   "status": 1
+  },
+  {
+   "from_bus": 41,
+   "to_bus": 42,
+   "r_ohm": 0.041,
+   "x_ohm": 0.0478,
+   "status": 1
+  },
+  {
+   "from_bus": 42,
+   "to_bus": 43,
+   "r_ohm": 0.0092,
+   "x_ohm": 0.0116,
+   "status": 1
+  },
+  {
+   "from_bus": 43,
+   "to_bus": 44,
+   "r_ohm": 0.1089,
+   "x_ohm": 0.1373,
+   "status": 1
+  },
+  {
+   "from_bus": 44,
+   "to_bus": 45,
+   "r_ohm": 0.0009,
+   "x_ohm": 0.0012,
+   "status": 1
+  },
+  {
+   "from_bus": 3,
+   "to_bus": 46,
+   "r_ohm": 0.0034,
+   "x_ohm": 0.0084,
+   "status": 1
+  },
+  {
+   "from_bus": 46,
+   "to_bus": 47,
+   "r_ohm": 0.0851,
+   "x_ohm": 0.2083,
+   "status": 1
+  },
+  {
+   "from_bus": 47,
+   "to_bus": 48,
+   "r_ohm": 0.2898,
+   "x_ohm": 0.7091,
+   "status": 1
+  },
+  {
+   "from_bus": 48,
+   "to_bus": 49,
+   "r_ohm": 0.0822,
+   "x_ohm": 0.2011,
+   "status": 1
+  },
+  {
+   "from_bus": 7,
+   "to_bus": 50,
+   "r_ohm": 0.0928,
+   "x_ohm": 0.0473,
+   "status": 1
+  },
+  {
+   "from_bus": 50,
+   "to_bus": 51,
+   "r_ohm": 0.3319,
+   "x_ohm": 0.114,
+   "status": 1
+  },
+  {
+   "from_bus": 8,
+   "to_bus": 52,
+   "r_ohm": 0.174,
+   "x_ohm": 0.0886,
+   "status": 1
+  },
+  {
+   "from_bus": 52,
+   "to_bus": 53,
+   "r_ohm": 0.203,
+   "x_ohm": 0.1034,
+   "status": 1
+  },
+  {
+   "from_bus": 53,
+   "to_bus": 54,
+   "r_ohm": 0.2842,
+   "x_ohm": 0.1447,
+   "status": 1
+  },
+  {
+   "from_bus": 54,
+   "to_bus": 55,
+   "r_ohm": 0.2813,
+   "x_ohm": 0.1433,
+   "status": 1
+  },
+  {
+   "from_bus": 55,
+   "to_bus": 56,
+   "r_ohm": 1.59,
+   "x_ohm": 0.5337,
+   "status": 1
+  },
+  {
+   "from_bus": 56,
+   "to_bus": 57,
+   "r_ohm": 0.7837,
+   "x_ohm": 0.263,
+   "status": 1
+  },
+  {
+   "from_bus": 57,
+   "to_bus": 58,
+   "r_ohm": 0.3042,
+   "x_ohm": 0.1006,
+   "status": 1
+  },
+  {
+   "from_bus": 58,
+   "to_bus": 59,
+   "r_ohm": 0.3861,
+   "x_ohm": 0.1172,
+   "status": 1
+  },
+  {
+   "from_bus": 59,
+   "to_bus": 60,
+   "r_ohm": 0.5075,
+   "x_ohm": 0.2585,
+   "status": 1
+  },
+  {
+   "from_bus": 60,
+   "to_bus": 61,
+   "r_ohm": 0.0974,
+   "x_ohm": 0.0496,
+   "status": 1
+  },
+  {
+   "from_bus": 61,
+   "to_bus": 62,
+   "r_ohm": 0.145,
+   "x_ohm": 0.0738,
+   "status": 1
+  },
+  {
+   "from_bus": 62,
+   "to_bus": 63,
+   "r_ohm": 0.7105,
+   "x_ohm": 0.3619,
+   "status": 1
+  },
+  {
+   "from_bus": 63,
+   "to_bus": 64,
+   "r_ohm": 1.041,
+   "x_ohm": 0.5302,
+   "status": 1
+  },
+  {
+   "from_bus": 10,
+   "to_bus": 65,
+   "r_ohm": 0.2012,
+   "x_ohm": 0.0611,
+   "status": 1
+  },
+  {
+   "from_bus": 65,
+   "to_bus": 66,
+   "r_ohm": 0.0047,
+   "x_ohm": 0.0014,
+   "status": 1
+  },
+  {
+   "from_bus": 11,
+   "to_bus": 67,
+   "r_ohm": 0.7394,
+   "x_ohm": 0.2444,
+   "status": 1
+  },
+  {
+   "from_bus": 67,
+   "to_bus": 68,
+   "r_ohm": 0.0047,
+   "x_ohm": 0.0016,
+   "status": 1
+  }
+ ],
+ "tie_lines_note": "case69.m contains only the 68 radial branches; no tie switches.",
+ "stats": {
+  "n_buses": 69,
+  "n_lines": 68,
+  "radial": true,
+  "total_p_kw": 3802.1,
+  "total_q_kvar": 2694.7
+ }
+}

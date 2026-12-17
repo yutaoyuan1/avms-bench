@@ -1,0 +1,31 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.venv/
+.env
+.claude/
+CLAUDE.md
+wandb/
+outputs/
+scratch/
+*.log
+# large archives live in the release assets, not in git
+*.tar
+*.tar.gz
+*.tar.zst
+*.zip
+# release-specific: large data shipped as release archives, local run outputs
+data/trajectories/
+runs/
+results/runs/
+results/check_*/
+results/task1_logs/
+downloads/
+# TNTP road networks: not redistributed, created locally by scripts/fetch_networks.py (see THIRD_PARTY.md)
+data/raw/
+data/processed/siouxfalls.json
+data/processed/ema.json
+results/tables/

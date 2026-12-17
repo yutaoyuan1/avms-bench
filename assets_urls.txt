@@ -1,0 +1,3 @@
+# <url> <sha256 of the archive>; fill the URL after the GitHub release / Zenodo upload
+https://github.com/yutaoyuan1/avms-bench/releases/download/v1.0.0/avms-bench-v1.0.0-trajectories-ieee33_siouxfalls.tar.gz 2404fc1b6a58dc7f97e107dd62681abb9f2e73eaa82219f7b962d3ce3c178686
+https://github.com/yutaoyuan1/avms-bench/releases/download/v1.0.0/avms-bench-v1.0.0-trajectories-ieee69_ema.tar.gz 4314300fb73232924ef12f948944202979f909b901399f2ed9b372ea2e3cd9b5

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "avmsbench"
+version = "1.0.0"
+description = "AV fleets as mobile storage under lossy telemetry: simulator, scenario splits and baselines"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["numpy", "scipy", "torch", "pandas"]
+
+[project.optional-dependencies]
+gym = ["gymnasium"]
+preprocess = ["pandapower"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "scripts"]
+testpaths = ["tests"]
