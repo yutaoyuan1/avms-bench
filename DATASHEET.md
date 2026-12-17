@@ -61,8 +61,8 @@ labels, so other label definitions can be computed by re-simulating an episode f
 
 ## Uses
 
-**Tasks already used for.** The CEEPE 2027 baseline study T. Yu et al., "Autonomous EV Fleets as Mobile Storage under Lossy Telemetry: A Coupled Power and Road Testbed and Baseline Study," submitted to CEEPE 2027, the world-model study
-T. Yu et al., "World Model Planning for Autonomous Mobile Energy Storage in Distribution Network Restoration," [arXiv:2612.25117](https://arxiv.org/abs/2612.25117), 2026 and the dataset paper {{DATASET_PAPER_CITATION}}.
+**Tasks already used for.** The world-model study
+T. Yu et al., "World Model Planning for Autonomous Mobile Energy Storage in Distribution Network Restoration," [arXiv:2612.25117](https://arxiv.org/abs/2612.25117), 2026 and the dataset paper (see the Citation section of the README).
 
 **What should it not be used for?** Results do not transfer directly to real feeders or fleets. The dark-signal
 travel-time factor, the stall probability, the ODD share and the telemetry model are modelling assumptions, not
@@ -71,7 +71,7 @@ measurements. Use the shifted split and the sensitivity settings to check how co
 ## Distribution
 
 **How is it distributed?** GitHub (https://github.com/yutaoyuan1/avms-bench) for code and small files, GitHub release assets and Zenodo
-({{DATA_DOI}}) for archives. **License:** code MIT, data CC BY 4.0.
+(DOI to be added) for archives. **License:** code MIT, data CC BY 4.0.
 
 ## Maintenance
 

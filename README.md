@@ -1,7 +1,5 @@
 # AVMS-Bench: Autonomous EV Fleets as Mobile Storage under Lossy Telemetry
 
-<!-- badges: fill after Zenodo, delete if unused -->
-[![Dataset DOI](https://zenodo.org/badge/DOI/{{DATA_DOI}}.svg)](https://doi.org/{{DATA_DOI}})
 [![Code license: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Data license: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA.md)
 
@@ -32,7 +30,7 @@ Decision step 5 min, 24 steps (120 min). Repair times follow a lognormal fit to 
 | Logged trajectories with labels, System 2 (release archive) | `data/trajectories/ieee69_ema/` | 12 GB unpacked, 1.35 GB archive |
 | Road networks (not distributed, created by `scripts/fetch_networks.py`) | `data/processed/siouxfalls.json`, `ema.json` | 0.04 MB |
 
-The trajectory archives are attached to the GitHub release and archived on Zenodo ({{DATA_DOI}}); everything else is
+The trajectory archives are attached to the GitHub release and archived on Zenodo (DOI to be added); everything else is
 in git. Checksums are in `SHA256SUMS`. The TNTP road networks are not part of the release (see THIRD_PARTY.md).
 
 ## Quickstart
@@ -121,11 +119,9 @@ differ only in `reward`, by at most 8e-6, because of GPU floating-point nondeter
 
 ## Citation
 
-```bibtex
-{{BIBTEX_DATASET_PAPER}}
-```
+If you use AVMS-Bench, please cite the dataset paper. Its arXiv entry will be added here as soon as the paper is announced. Until then, use the "Cite this repository" button on the right, which is generated from [CITATION.cff](CITATION.cff).
 
-Please also cite the CEEPE 2027 paper if you use the baseline results: T. Yu et al., "Autonomous EV Fleets as Mobile Storage under Lossy Telemetry: A Coupled Power and Road Testbed and Baseline Study," submitted to CEEPE 2027
+<!-- BIBTEX_DATASET_PAPER: replace this line with the bibtex block of the dataset paper -->
 
 ## License
 
